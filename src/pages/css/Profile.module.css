@@ -1,0 +1,222 @@
+.container {
+  min-height: 100vh;
+  background: #f8f9fa;
+   display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+}
+
+.wrapper {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.pageTitle {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 24px 0;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+}
+
+.profileSection {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.avatarContainer {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.cameraButton {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 28px;
+  height: 28px;
+  background: #7c3aed;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cameraButton:hover {
+  background: #6d28d9;
+  transform: scale(1.05);
+}
+
+.cameraButton:active {
+  transform: scale(0.95);
+}
+
+.userInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.userName {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 4px 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.userEmail {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.description {
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Tablet responsiveness */
+@media (max-width: 768px) {
+  .wrapper {
+    max-width: 380px;
+  }
+
+  .pageTitle {
+    font-size: 22px;
+  }
+
+  .card {
+    padding: 22px;
+  }
+
+  .avatar {
+    width: 75px;
+    height: 75px;
+  }
+
+  .cameraButton {
+    width: 26px;
+    height: 26px;
+  }
+
+  .userName {
+    font-size: 17px;
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .container {
+    padding: 16px;
+  }
+
+  .pageTitle {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .profileSection {
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+
+  .avatar {
+    width: 70px;
+    height: 70px;
+  }
+
+  .cameraButton {
+    width: 24px;
+    height: 24px;
+  }
+
+  .cameraButton svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .userName {
+    font-size: 16px;
+    margin-bottom: 3px;
+  }
+
+  .userEmail {
+    font-size: 13px;
+  }
+
+  .description {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+}
+
+/* Small mobile devices */
+@media (max-width: 360px) {
+  .container {
+    padding: 12px;
+  }
+
+  .pageTitle {
+    font-size: 18px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .avatar {
+    width: 65px;
+    height: 65px;
+  }
+
+  .cameraButton {
+    width: 22px;
+    height: 22px;
+  }
+
+  .userName {
+    font-size: 15px;
+  }
+
+  .userEmail {
+    font-size: 12px;
+  }
+
+  .description {
+    font-size: 12px;
+  }
+}
